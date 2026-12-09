@@ -1,0 +1,48 @@
+{
+    "nombre": "Bastilipo",
+    "num_empleados": 5,
+    "convenios": [
+        {
+            "fecha_inicio": "2026-12-09",
+            "fecha_fin": "2027-02-12",
+            "alumnos": [
+                {
+                    "nombre": "Mario",
+                    "apellidos": "Garcia Santos",
+                    "fecha_nac": "2005-03-18",
+                    "email": "mgarsan719@gmail.com",
+                    "nota_final": 9
+                },
+                {
+                    "nombre": "Abraham",
+                    "apellidos": "Ojeda Santos",
+                    "fecha_nac": "2000-03-18",
+                    "email": "abraham888@gmail.com",
+                    "nota_final": 7
+                }
+            ],
+            "num_horas": 250
+        },
+        {
+            "fecha_inicio": "2027-01-09",
+            "fecha_fin": "2027-02-12",
+            "alumnos": [
+                {
+                    "nombre": "Mario",
+                    "apellidos": "Garcia Santos",
+                    "fecha_nac": "2005-03-18",
+                    "email": "mgarsan719@gmail.com",
+                    "nota_final": 9
+                },
+                {
+                    "nombre": "Abraham",
+                    "apellidos": "Ojeda Santos",
+                    "fecha_nac": "2000-03-18",
+                    "email": "abraham888@gmail.com",
+                    "nota_final": 7
+                }
+            ],
+            "num_horas": 300
+        }
+    ]
+}
